@@ -58,6 +58,7 @@ https://mystery.knightlab.com/
 
 - [A=B](https://store.steampowered.com/app/1720850/AB/) - Markov algorithms. What can you achieve with a set of string replacements
 - [Lists and Lists](https://eblong.com/zarf/zweb/lists/) on Lisp
+- [Qbdimes](https://qbdimes.com/) - Play QB Dimes online free: read NFL defenses in Daily 5, grind Unlimited Mode with No-INT streaks, master Anti-Blitz Drills, and aim for a 158.
 - https://store.steampowered.com/app/933970/Brainfuck/
 
 # Not really computer games, but other CS classroom activities
